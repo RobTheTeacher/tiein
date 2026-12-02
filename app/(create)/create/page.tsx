@@ -12,6 +12,8 @@ const CreatePostPage = async () => {
   return (
     <>
       <CreatePageHeader />
+      <img className="absolute top-0 -z-10 h-auto w-full" src="/backgrounds/create-bg.png" />
+
       <div className="p-4">
         <CreatePostForm states={locations} homeState={homeState} />
       </div>

@@ -119,7 +119,7 @@ const CreatePostForm = ({ states, homeState }: { states: StateType[], homeState:
           </div>
         </div>
         <div className="w-full mt-16 md:flex gap-4">
-          <div className="flex gap-8 basis-[calc((100%/3)-8px)]">
+          <div className="flex gap-8 basis-[calc((100%/3)-8px)] mb-4">
             <Controller
               name="state"
               control={control}
@@ -148,7 +148,7 @@ const CreatePostForm = ({ states, homeState }: { states: StateType[], homeState:
               )}
             />
           </div>
-          <div className="basis-[calc((100%/3)-8px)] flex md:justify-between g-4">
+          <div className="basis-[calc((100%/3)-8px)] flex md:justify-between g-4 mb-4">
             <Controller
               name="date"
               control={control}
@@ -178,7 +178,7 @@ const CreatePostForm = ({ states, homeState }: { states: StateType[], homeState:
               )}
             />
           </div>
-          <div className="basis-[calc((100%/3)-8px)] flex md:justify-between g-4">
+          <div className="basis-[calc((100%/3)-8px)] flex md:justify-between g-4 mb-4">
             <Controller
               name="time"
               control={control}

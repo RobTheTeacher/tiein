@@ -15,8 +15,8 @@ const LoopButton = ({ user, post, loopedIn }: { user: string, post: number, loop
   return (
     <>
       {user &&
-        <div className="postLink" onClick={handleClick}>
-          {loop ? "UnLoop" : "Keep me in the loop"}
+        <div className="postLink h-16 flex justify-center" onClick={handleClick}>
+          <img className="h-full w-auto" src={loop ? "account/loop-inactive.png" : "account/loop-active.png"} />
         </div >
       }
     </>

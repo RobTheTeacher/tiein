@@ -3,7 +3,7 @@ import Link from "next/link"
 
 const CreatePostButton = () => {
   return (
-      <Link title="Create thread" className="linkButton" href="/create"><Plus size={64} className="text-orange"/></Link>
+      <Link title="Create thread" className="linkButton" href="/create"><img className="h-16 w-auto" src="create.png" alt="create" /></Link>
   )
 }
 

@@ -1,15 +1,14 @@
 import FAQ from "./faq.index"
-
 const faqs = [
   {
     question: "What is all the terminology/words used on here?",
-    answer: 
-    [
-      "• Thread - event invite",
-      "• Ties - other users",
-      "• Tie ins - Other people’s events that you have attended/will attend that are saved to your profile",
-      "• My threads - thread a user has created"
-    ]
+    answer:
+      [
+        "• Thread - event invite",
+        "• Ties - other users",
+        "• Tie ins - Other people’s events that you have attended/will attend that are saved to your profile",
+        "• My threads - thread a user has created"
+      ]
   },
   {
     question: "How do I make a thread?",
@@ -22,12 +21,14 @@ const faqs = [
   }
 ]
 
-const FAQs = () => {
+
+const FAQPage = () => {
   return (
-    <div>
+    <div className="">
+      <h2 className="text-3xl font-bold text-center mb-8">Frequently Asked Questions</h2>
       {faqs && faqs.map((faq, index) => <FAQ key={index} {...faq} />)}
     </div>
   )
 }
 
-export default FAQs
+export default FAQPage

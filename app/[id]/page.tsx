@@ -56,7 +56,7 @@ const PostPage = async ({ params }: { params: Promise<{ id: string }> }) => {
           </div>
           {(user && !isAuthor) &&
             <div className="w-full md:pl-[10%]">
-              <div className="flex flex-col justify-between md:flex-row gap-4 my-4">
+              <div className="flex justify-between gap-4 my-4">
                 <TieButton user={user.id} post={pageId!} tiedIn={tiedIn} />
                 <LoopButton user={user.id} post={pageId!} loopedIn={loopedIn} />
               </div>
